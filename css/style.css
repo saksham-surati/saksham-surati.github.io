@@ -1,0 +1,199 @@
+body{
+    padding: 20px;
+    background-color: rgb(182, 125, 247);
+    color: rgb(253, 249, 249);
+    font-family: Arial, sans-serif;
+    
+    
+
+    text-align: center;
+}
+img{
+    width: 220px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    box-shadow:0 5px 15px gray;
+    
+
+    opacity: 0;
+    
+    animation: fadeIn 1s;
+    animation-fill-mode: forwards;
+
+    
+}
+img:hover{
+    box-shadow: 0px 8px 18px  red;
+}
+.about{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 20px;
+}
+.section{
+    padding: 20px;
+     background-color: rgb(69, 49, 110);
+     border-radius: 15px;
+    box-shadow: 0px 4px 10px gray;
+    max-width: 800px;
+    margin: 20px auto;
+    transition: 0.3s;
+    
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+li{
+    padding: 10px;
+    background-color: rgb(19, 21, 21) ;
+    border-radius: 20px;
+    box-shadow: 0px 7px 15px black;
+    font-weight: bold;
+    transition: 0.3s;
+ transform: scale(0.5);
+
+    opacity: 0;
+}
+li:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 8px 18px  yellow;
+}
+
+.animate-badge{
+        animation:badgepop 0.5s forwards;
+    }
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }to{
+        opacity:1;
+    }
+
+}
+
+.profile-text{
+    opacity: 0;
+    transform: translateX(600px);
+    animation: slideIn 1s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.4s;
+    color: black;
+    font-style: bold;
+}
+
+@keyframes slideIn{
+   from{opacity: 0;
+    transform: translateX(600px);} 
+    
+    to{opacity: 1;
+    transform: translateX(0);}
+}
+
+.about-card{
+    opacity: 0;
+    transform: translateY(100px);
+
+    animation: cardUp 1s;
+    animation-delay: 1.5s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes cardUp{
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.skills-card{
+    opacity: 0;
+    transform: translateY(100px);
+
+    
+}
+.animate-card{
+    animation: cardUp 1s;
+    animation-fill-mode: forwards;
+}
+
+
+@keyframes badgepop{
+    from{
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+li:nth-child(1){
+    animation-delay: 1s;
+}
+
+li:nth-child(2){
+    animation-delay: 1.2s;
+}
+
+li:nth-child(3){
+    animation-delay: 1.4s;
+}
+
+li:nth-child(4){
+    animation-delay: 1.6s;
+}
+
+li:nth-child(5){
+    animation-delay: 1.8s;
+}
+
+li:nth-child(6){
+    animation-delay: 2.0s;
+}
+.projects-card{
+      opacity: 0;
+    transform: translateY(100px);
+
+   
+}
+.contact-card{
+    opacity: 0;
+    transform: translateY(100px);
+    
+    
+}
+
+.section:hover{    
+    box-shadow: 0px 8px 18px  red;
+
+}
+
+a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(255,0,0);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 10px;
+}
