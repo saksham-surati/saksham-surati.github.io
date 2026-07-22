@@ -53,7 +53,7 @@ Upcoming additions include:
 https://github.com/saksham-surati
 
 **LinkedIn:**
-https://www.linkedin.com/in/saksham-surati/
+https://www.linkedin.com/in/saksham-surati-b71220367/
 
 ---
 
