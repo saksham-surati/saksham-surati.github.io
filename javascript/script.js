@@ -1,5 +1,5 @@
 const aboutText = document.getElementById("about-text");
-const originalText = "Hello there! My name is Saksham Surati. I am a BCA student at Naranlala College of Professional and Applied Science. I am passionate about learning web development and enjoy building websites while improving my programming skills. I am currently learning HTML and working step by step toward becoming a professional ASP.NET Core Web Developer. My goal is to build modern, user-friendly web applications and continue growing as a developer through real-world projects and continuous learning.";
+const originalText = "Hello there! My name is Saksham Surati. I am a BCA student at Naranlala College of Professional and Applied Science. I am passionate about learning web development and enjoy building websites while improving my programming skills. I am currently learning ASP.Net Core technology and working step by step toward becoming a professional ASP.NET Core Web Developer. My goal is to build modern, user-friendly web applications and continue growing as a developer through real-world projects and continuous learning.";
 aboutText.textContent = "";
 let index = 0;
 
